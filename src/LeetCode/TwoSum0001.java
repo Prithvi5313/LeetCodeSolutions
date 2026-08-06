@@ -22,7 +22,7 @@
 //        Input: nums = [3,3], target = 6
 //        Output: [0,1]
 
-package Arrays;
+package LeetCode;
 import java.util.Arrays;
 import java.util.HashMap;
 
@@ -47,7 +47,7 @@ public class TwoSum0001 {
     }
 
     public static void main(String[] args) {
-        int[] nums = {2, 7, 11, 15};
+        int[] nums = {11, 7, 2, 15};
         int target = 9;
 
         int[] result = twoSum(nums, target);
